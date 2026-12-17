@@ -60,7 +60,7 @@ get_header(); ?>
             <h1 class="content-title"><?php echo get_theme_mod('main_title', 'Every Twist Tells a Tale'); ?></h1>
             <p class="content-subtitle"><?php echo get_theme_mod('main_subtitle', 'Step into a living storybook, where magic winds through enchanted pathways & whimsical rooms as familiar tales come to life.'); ?></p>
             <div class="content-description">
-                <p><?php echo get_theme_mod('main_description', 'Next door to FairyTale Village, this all-new walk-through experience invites you to wander, wonder, and rediscover your favorite childhood stories — one twist at a time.'); ?></p>
+                <p><?php echo get_theme_mod('main_description', 'This all-new walk-through experience invites you to wander, wonder, and rediscover your favorite childhood stories — one twist at a time.'); ?></p>
             </div>
             <div class="hero-buttons">
                 <a href="<?php echo esc_url(get_field('cta_button_url') ?: 'https://onceuponamaze.simpletix.com'); ?>" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
@@ -171,7 +171,7 @@ get_header(); ?>
             <div class="experience-card">
                 <div class="experience-icon">📍</div>
                 <h3><?php echo get_field('location_title') ?: 'Great Location'; ?></h3>
-                <p><?php echo get_field('location_desc') ?: 'Inside North Point Mall, Alpharetta, GA<br>Next to FairyTale Village on the 2nd floor'; ?></p>
+                <p><?php echo get_field('location_desc') ?: 'Inside North Point Mall, Alpharetta, GA<br>On the 2nd floor'; ?></p>
             </div>
             
             <div class="experience-card">

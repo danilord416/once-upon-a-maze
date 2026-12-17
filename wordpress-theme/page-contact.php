@@ -100,7 +100,7 @@ get_header(); ?>
                     <p><strong>Once Upon a Maze</strong></p>
                     <p><?php echo get_theme_option('business_address', '1000 North Point Cir'); ?></p>
                     <p><?php echo get_field('location_details') ?: 'Alpharetta, GA 30022'; ?></p>
-                    <p><?php echo get_field('location_floor') ?: '2nd Floor, next to FairyTale Village'; ?></p>
+                    <p><?php echo get_field('location_floor') ?: '2nd Floor'; ?></p>
                 </div>
                 <div class="contact-extra">
                     <p><i class="fas fa-parking"></i> Free parking available</p>

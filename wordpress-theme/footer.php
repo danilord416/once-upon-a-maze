@@ -6,7 +6,7 @@
                 <div class="footer-section">
                     <h4>Location</h4>
                     <p><?php echo get_theme_option('business_address', '1000 North Point Cir'); ?><br><?php echo get_field('location_city_state') ?: 'Alpharetta, GA 30022'; ?></p>
-                    <p><?php echo get_field('location_floor') ?: '2nd Floor, next to FairyTale Village'; ?></p>
+                    <p><?php echo get_field('location_floor') ?: '2nd Floor'; ?></p>
                 </div>
                 
                 <div class="footer-section">
